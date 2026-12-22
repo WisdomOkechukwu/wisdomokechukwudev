@@ -22,7 +22,7 @@ There are no tests. Check changes with `npm run lint` and `npm run build`.
 
 ## Layout
 
-- `app/portfolio.ts`: **single source of truth for all content**: `site` (live URL, name, job title, SEO description, specialties, education), `profile` (email, WhatsApp, résumé path), `roles` (employment history; `id` is the slug used in URLs/anchors), `toolkit` (skills grouped, each with a `logo` filename), `highlights` (selected-work cards, `as const` so `icon` is a typed union). Change content here, not in JSX.
+- `app/portfolio.ts`: **single source of truth for all content**: `site` (live URL, name, job title, SEO description, availability, specialties, education), `profile` (email, LinkedIn, résumé path), `roles` (employment history; `id` is the slug used in URLs/anchors), `toolkit` (skills grouped like the résumé's Skills section; `logo` is optional), `highlights` (selected-work cards, `as const` so `icon` is a typed union). Change content here, not in JSX.
 - `app/components/resume-sections.tsx`: the section components `Work`, `Experience`, `Profile`, `Toolkit`, `Contact`. These are server components, reused across pages.
 - `app/page.tsx`: homepage (poster/cover hero, "Where I've worked" strip, then all sections).
 - `app/layout.tsx`: fixed masthead (`.mast`), nav anchors to `/#about`, `/#work`, `/#experience`, `/#contact`, footer, and mounts `<ScrollNavigation/>`.
@@ -37,10 +37,14 @@ There are no tests. Check changes with `npm run lint` and `npm run build`.
 - `wisdom-okechukwu-resume.pdf`: source résumé, linked for download in several places
 - `wisdom-sweatshirt.webp` (hero, also the CSS mask for the name knockout), `wisdom-portrait.webp`, `wisdom-logo.jpg` (brand source)
 - Derived from those: `og-image.jpg` (1200×630 social share card; JPEG because WhatsApp/LinkedIn previews don't reliably render WebP), `wisdom-logo-96.webp` (masthead logo), `favicon-96.png`, `apple-touch-icon.png`. Regenerate them if the source images change.
-- `tool-logos/<logo>.svg`: one per `toolkit[].skills[].logo`. Adding a skill requires a matching SVG.
+- `tool-logos/<logo>.svg`: one per `toolkit[].skills[].logo`. Skills without a `logo` still appear in the skills list but are left out of the logo marquee.
 - `work/<icon>.webp`: one per `highlights[].icon` (`payments`, `fraud`, `security`)
 - `licenses/`: third-party license texts. Record image/logo provenance in `IMAGE_CREDITS.md`.
 - Images use `next/image` with `unoptimized` (required for static export).
+
+## Résumé PDF
+
+`public/wisdom-okechukwu-resume.pdf` and `app/portfolio.ts` should say the same things (roles, bullets, tools, skills, contact). Update both together.
 
 ## Homepage Preview.html
 

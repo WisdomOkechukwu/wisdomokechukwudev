@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   applicationName: site.name,
   authors: [{ name: site.name, url: site.url }],
   creator: site.name,
-  keywords: [site.name, site.jobTitle, "Backend Developer", "Lead Engineer", "Payments engineer", "Fraud prevention", "Fintech", "Nigeria", ...toolkit.flatMap(group => group.skills.map(skill => skill.name))],
+  keywords: [site.name, site.jobTitle, "Backend Developer", "Lead Engineer", "Payments engineer", "Crypto", "Fraud prevention", "Fintech", "Remote",...toolkit.flatMap(group => group.skills.map(skill => skill.name))],
   alternates: { canonical: "/", types: { "text/plain": "/llms.txt" } },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
   openGraph: { type: "profile", firstName: "Wisdom", lastName: "Okechukwu", url: "/", siteName: site.name, locale: "en_US", title: defaultTitle, description: site.description, images: [shareImage] },

@@ -14,6 +14,9 @@ The local SVGs use Simple Icons 16.34.0 artwork in the listed brand colors. The 
 - PHP · CC-BY-SA-4.0. [Artwork source](https://php.net/download-logos.php)
 - OpenAI · Simple Icons 13.21.0 (removed from later releases), recoloured #111111. [Brand guidelines](https://openai.com/brand)
 - Vue.js · CC-BY-NC-SA-4.0. [Artwork source](https://github.com/vuejs/art/blob/a1c78b74569b70a25300925b4eacfefcc143b8f6/logo.svg)
+- Bootstrap · MIT (via Simple Icons 16.34.0).
+- Git · CC-BY-3.0, Git logo by Jason Long (via Simple Icons 16.34.0). [Artwork source](https://git-scm.com/downloads/logos)
+- Express, Alpine.js, Tailwind CSS, Jest, Sentry, Sequelize · Simple Icons 16.34.0 (CC0), in their brand colors.
 
 ## Selected work
 

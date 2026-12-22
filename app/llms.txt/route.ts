@@ -8,12 +8,12 @@ export function GET() {
 
 > ${site.description}
 
-${site.name} is a ${site.jobTitle.toLowerCase()} based in ${site.location}. Wisdom leads technical teams and works across APIs, interfaces, and the cloud services behind them, and wants to bring that experience to e-commerce platforms that keep customers and their transactions safe.
+${site.name} is a ${site.jobTitle.toLowerCase()} (${site.availability.toLowerCase()}). Wisdom works across APIs, interfaces, and the cloud services behind them, and is looking for a challenging role with the chance to bring real value to the team and product.
 
 ## Contact
 
 - Email: ${profile.email}
-- WhatsApp: ${profile.whatsappUrl}
+- LinkedIn: ${profile.linkedinUrl}
 - Résumé (PDF): ${site.url}${profile.resume}
 - Website: ${site.url}/
 

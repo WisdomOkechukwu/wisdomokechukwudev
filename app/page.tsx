@@ -7,7 +7,7 @@ import { profile, roles, site, toolkit } from "./portfolio";
 const person = {
   "@type": "Person", "@id": `${site.url}/#person`, name: site.name, jobTitle: site.jobTitle, description: site.description,
   url: `${site.url}/`, image: `${site.url}/wisdom-sweatshirt.webp`, email: `mailto:${profile.email}`,
-  address: { "@type": "PostalAddress", addressCountry: "NG" },
+  sameAs: [profile.linkedinUrl],
   worksFor: { "@type": "Organization", name: roles[0].company },
   alumniOf: { "@type": "CollegeOrUniversity", name: site.education.school },
   knowsAbout: [...toolkit.flatMap(group => group.skills.map(skill => skill.name)), ...site.specialties.split(", ")],

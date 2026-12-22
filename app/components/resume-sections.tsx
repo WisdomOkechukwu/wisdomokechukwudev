@@ -5,7 +5,7 @@ import { highlights, profile, roles, site, toolkit } from "../portfolio";
 
 export function Work() {
   return <section className="wrap section work" id="work">
-    <header className="section-heading"><h2>Selected work</h2><p>Three systems I’ve built across payments, fraud prevention, and API security.</p></header>
+    <header className="section-heading"><h2>Selected work</h2><p>Three systems I’ve built across payments, crypto, fraud prevention, and secure platforms.</p></header>
     <div className="highlight-list">{highlights.map(({ name, description, icon, role }) => <article key={name}>
       <a href={`#work-${role}`}>
         <WorkIcon kind={icon}/>
@@ -17,7 +17,7 @@ export function Work() {
 }
 
 const toolLogos = new Map(toolkit.flatMap(group => group.skills.map(tool => [tool.name, tool.logo] as const)));
-toolLogos.set("React", "react");
+toolLogos.set("JavaScript", "javascript");
 
 export function Experience() {
   return <section className="experience section" id="experience" aria-labelledby="experience-title">
@@ -58,15 +58,15 @@ export function Experience() {
 
 export function Profile() {
   return <section className="about-section section" id="about"><div className="wrap about-grid">
-    <h2>About me</h2><div><p className="statement">I build secure web platforms for people moving money and accessing information.</p>
-    <p>I’m Wisdom, a fullstack software engineer with over five years of experience. My work spans payment processing, fraud prevention, and government platforms. I lead technical teams and work across the API, the interface, and the cloud services behind them.</p>
-    <p>I want to bring that experience to e-commerce, building platforms that keep customers and their transactions safe.</p>
+    <h2>About me</h2><div><p className="statement">I build the systems that move money and keep it safe.</p>
+    <p>I’m Wisdom, a full stack software engineer with 5+ years in fintech. I’ve shipped payment, wallet, and crypto infrastructure handling millions in daily transactions, integrated new tokens and blockchain networks with Fireblocks, and built fault-tolerant webhook delivery for business customers. Along the way, my work has cut fraudulent activity by 92%, brought in ~$200,000 in new revenue, and kept a government platform at 99.9% uptime.</p>
+    <p>I work across the stack with Laravel, Node.js, TypeScript, React, and Vue on AWS and Azure, and I’m looking for a role that challenges me and where I can bring real value to the team and product.</p>
     <p className="education"><strong>{site.education.degree}</strong><br/>{site.education.school} · {site.education.dates}</p></div>
   </div></section>;
 }
 
 export function Toolkit() {
-  const tools = toolkit.flatMap(({ skills }) => skills);
+  const tools = toolkit.flatMap(({ skills }) => skills).filter(tool => tool.logo);
   return <section className="wrap section tools" id="toolkit">
     <h2 className="tools-heading">Technical skills</h2>
     <div className="tools-window" aria-hidden="true">
@@ -91,7 +91,7 @@ export function Contact() {
     <div><h2>Get in touch.</h2><p>For engineering roles and project enquiries.</p></div>
     <div className="contacts">
       <a href={`mailto:${profile.email}`}>{profile.email}</a>
-      <a href={profile.whatsappUrl}>Message me on WhatsApp</a>
+      <a href={profile.linkedinUrl}>Connect on LinkedIn</a>
       <a href={profile.resume} download>Download my résumé</a>
     </div>
   </div></section>;
