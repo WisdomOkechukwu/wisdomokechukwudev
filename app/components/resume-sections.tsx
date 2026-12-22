@@ -1,13 +1,17 @@
 import Image from "next/image";
+import { StoryNavigation } from "./story-navigation";
 import { WorkIcon } from "./work-icon";
-import { highlights, profile, roles, toolkit } from "../portfolio";
+import { highlights, profile, roles, site, toolkit } from "../portfolio";
 
 export function Work() {
   return <section className="wrap section work" id="work">
     <header className="section-heading"><h2>Selected work</h2><p>Three systems I’ve built across payments, fraud prevention, and API security.</p></header>
-    <div className="highlight-list">{highlights.map(({ name, description, icon }) => <article key={name}>
-      <WorkIcon kind={icon}/>
-      <h3>{name}</h3><p>{description}</p>
+    <div className="highlight-list">{highlights.map(({ name, description, icon, role }) => <article key={name}>
+      <a href={`#work-${role}`}>
+        <WorkIcon kind={icon}/>
+        <h3>{name}</h3><p>{description}</p>
+        <span className="highlight-more">At {roles.find(item => item.id === role)?.company}<span aria-hidden="true">→</span></span>
+      </a>
     </article>)}</div>
   </section>;
 }
@@ -22,6 +26,7 @@ export function Experience() {
         <h2 id="experience-title">Experience</h2>
         <a href={profile.resume} download>Download résumé</a>
       </header>
+      <StoryNavigation stories={roles.map(({ id, company }) => ({ id, company }))}/>
       <div className="story-rail" role="region" aria-label="Employment stories" tabIndex={0}>
         {roles.map(role => <article className="career-story" id={`work-${role.id}`} key={role.id} tabIndex={-1} aria-labelledby={role.id}>
           <a className="story-cover" href={`#work-${role.id}`} aria-label={`View responsibilities at ${role.company}`}>
@@ -56,7 +61,7 @@ export function Profile() {
     <h2>About me</h2><div><p className="statement">I build secure web platforms for people moving money and accessing information.</p>
     <p>I’m Wisdom, a fullstack software engineer with over five years of experience. My work spans payment processing, fraud prevention, and government platforms. I lead technical teams and work across the API, the interface, and the cloud services behind them.</p>
     <p>I want to bring that experience to e-commerce, building platforms that keep customers and their transactions safe.</p>
-    <p className="education"><strong>B.Sc. Computer Science</strong><br/>Covenant University · Aug 2015 – Jul 2019</p></div>
+    <p className="education"><strong>{site.education.degree}</strong><br/>{site.education.school} · {site.education.dates}</p></div>
   </div></section>;
 }
 
@@ -68,7 +73,7 @@ export function Toolkit() {
       <div className="tools-track">
         {[0, 1].map(copy => <div className="tools-group" key={copy}>
           {tools.map(tool => <span className="tool-mark" key={tool.name}>
-            <Image src={`/tool-logos/${tool.logo}.svg`} alt="" width={36} height={36} unoptimized loading="eager"/>
+            <Image src={`/tool-logos/${tool.logo}.svg`} alt="" width={36} height={36} unoptimized loading="eager" fetchPriority="low"/>
             {tool.name}
           </span>)}
         </div>)}
@@ -76,7 +81,7 @@ export function Toolkit() {
     </div>
     <dl>
       {toolkit.map(({ group, skills }) => <div key={group}><dt>{group}</dt><dd>{skills.map(tool => tool.name).join(", ")}</dd></div>)}
-      <div><dt>Specialties</dt><dd>Secure payment systems, API architecture, microservices, data protection, fraud prevention, CI/CD, Scrum and Kanban</dd></div>
+      <div><dt>Specialties</dt><dd>{site.specialties}</dd></div>
     </dl>
   </section>;
 }

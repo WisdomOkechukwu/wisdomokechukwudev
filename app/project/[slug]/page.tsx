@@ -6,7 +6,9 @@ type Props = { params: Promise<{slug: string}> };
 export function generateStaticParams() { return roles.map(role => ({ slug: role.id })); }
 export async function generateMetadata({params}: Props) {
   const {slug} = await params;
-  return { title: `${roles.find(role => role.id === slug)?.company || "Experience"} — Wisdom Okechukwu` };
+  const role = roles.find(item => item.id === slug);
+  if (!role) return { title: "Experience" };
+  return { title: `${role.title} at ${role.company}`, description: `Wisdom Okechukwu, ${role.title} at ${role.company} (${role.dates}): ${role.focus}. ${role.contributions[0]}`, alternates: { canonical: `/project/${role.id}` } };
 }
 export default async function RolePage({params}: Props) {
   const {slug} = await params;

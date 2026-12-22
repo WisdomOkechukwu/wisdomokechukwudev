@@ -69,7 +69,7 @@ export function installPortfolioScroll() {
   function follow(event) {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const link = event.target.closest?.("a[href]");
-    if (!link || link.hasAttribute("download") || link.target || !link.hash) return;
+    if (!link || link.hasAttribute("download") || link.target || !link.hash || link.closest(".story-nav")) return;
     if (link.origin !== location.origin || link.pathname !== location.pathname || link.search !== location.search) return;
     const story = link.closest?.(".career-story");
     if (link.classList.contains("close-story") && story) {

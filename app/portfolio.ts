@@ -1,4 +1,14 @@
 // Résumé content and technology stacks confirmed by Wisdom.
+export const site = {
+  url: "https://wisdom-okechukwu-portfolio.flourishingblueberry6.chatgpt.site",
+  name: "Wisdom Okechukwu",
+  jobTitle: "Fullstack Software Engineer",
+  description: "Wisdom Okechukwu is a fullstack software engineer with 5+ years building secure payment systems, fraud prevention, and fullstack web platforms with Laravel, Node.js, TypeScript, React, and Go.",
+  location: "Nigeria",
+  specialties: "Secure payment systems, API architecture, microservices, data protection, fraud prevention, CI/CD, Scrum and Kanban",
+  education: { degree: "B.Sc. Computer Science", school: "Covenant University", dates: "Aug 2015 – Jul 2019" },
+};
+
 export const profile = {
   email: "thewisdomokechukwu@gmail.com",
   whatsappUrl: "https://wa.me/2349068982486",
@@ -74,6 +84,7 @@ export const toolkit = [
       { name: "PHP", logo: "php" },
       { name: "Laravel", logo: "laravel" },
       { name: "Livewire", logo: "livewire" },
+      { name: "Inertia.js", logo: "inertia" },
       { name: "JavaScript (ES6+)", logo: "javascript" },
       { name: "React.js", logo: "react" },
       { name: "React Native", logo: "react" },
@@ -111,7 +122,7 @@ export const toolkit = [
 ];
 
 export const highlights = [
-  { icon: "payments", name: "Payment gateway integrations", description: "Multi-channel payment APIs with real-time verification and automated refunds." },
-  { icon: "fraud", name: "Fraud detection & behavioral analytics", description: "Machine-learning-assisted transaction tracking that flags anomalies." },
-  { icon: "security", name: "Secure API systems", description: "Tokenized, role-based gateways for communication between microservices." },
+  { icon: "payments", role: "dantown", name: "Payment gateway integrations", description: "Multi-channel payment APIs with real-time verification and automated refunds." },
+  { icon: "fraud", role: "tribe", name: "Fraud detection & behavioral analytics", description: "Machine-learning-assisted transaction tracking that flags anomalies." },
+  { icon: "security", role: "open-policy", name: "Secure API systems", description: "Tokenized, role-based gateways for communication between microservices." },
 ] as const;
