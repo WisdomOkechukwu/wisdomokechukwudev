@@ -20,11 +20,11 @@ export const roles = [
   {
     id: "dantown", company: "Dantown", title: "Backend Developer", dates: "Nov 2021 – Present",
     headline: "Keeping every wallet in balance",
-    story: "At Dantown, I build the payment, wallet, and crypto systems behind millions in daily transactions, with multiple payment gateways and automated reconciliation. I’ve integrated 15+ crypto tokens across multiple blockchain networks with Fireblocks and built fault-tolerant webhook delivery for business customers.",
+    story: "At Dantown, I build the payment, wallet, and crypto systems behind millions in daily transactions, with multiple payment gateways and automated reconciliation. I’ve optimized 15+ crypto tokens across multiple blockchain networks with Fireblocks and built fault-tolerant webhook delivery for business customers.",
     focus: "Payments, wallets & crypto infrastructure", tools: ["PHP", "Laravel", "TypeScript", "Node.js", "Vue.js", "Fireblocks", "Tatum", "PostgreSQL", "MySQL", "Redis", "WebSockets", "Docker"],
     contributions: [
       "Build and maintain high-volume payment, wallet, and crypto systems handling millions in daily transactions, with multiple payment gateways and automated reconciliation.",
-      "Integrated 15+ crypto tokens across multiple blockchain networks into the Dantown crypto system for business customers, using Fireblocks.",
+      "Optimized 15+ crypto tokens across multiple blockchain networks in the Dantown crypto system for business customers, using Fireblocks.",
       "Built a fault-tolerant webhook delivery system for business customers using the Dantown crypto system.",
       "Built user tracking and engagement features that brought in ~$200,000 in revenue between Q1 and Q3 2023.",
       "Built fraud detection and anomaly tracking that reduced transaction inconsistencies by over 60%.",
@@ -166,7 +166,7 @@ export const toolkit: { group: string; skills: Skill[] }[] = [
 ];
 
 export const highlights = [
-  { icon: "payments", role: "dantown", name: "Payment, wallet & crypto infrastructure", description: "Fireblocks token and network integrations, and fault-tolerant webhook delivery for business customers." },
+  { icon: "payments", role: "dantown", name: "Payment, wallet & crypto infrastructure", description: "Fireblocks token and network optimization, and fault-tolerant webhook delivery for business customers." },
   { icon: "fraud", role: "tribe", name: "Fraud prevention & behavioral analytics", description: "Behavioral analytics and face matching that cut fraudulent activity by 92%." },
   { icon: "security", role: "open-policy", name: "Secure government platform", description: "OWASP-aligned authentication and role-based access, kept at 99.9% uptime on Azure." },
 ] as const;
