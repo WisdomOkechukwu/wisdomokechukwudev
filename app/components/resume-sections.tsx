@@ -59,7 +59,7 @@ export function Experience() {
 export function Profile() {
   return <section className="about-section section" id="about"><div className="wrap about-grid">
     <h2>About me</h2><div><p className="statement">I build the systems that move money and keep it safe.</p>
-    <p>I’m Wisdom, a full stack software engineer with 5+ years in fintech. I’ve shipped payment, wallet, and crypto infrastructure handling millions in daily transactions, integrated new tokens and blockchain networks with Fireblocks, and built fault-tolerant webhook delivery for business customers. Along the way, my work has cut fraudulent activity by 92%, brought in ~$200,000 in new revenue, and kept a government platform at 99.9% uptime.</p>
+    <p>I’m Wisdom, a full stack software engineer with 5+ years in fintech. I’ve shipped payment, wallet, and crypto infrastructure handling millions in daily transactions, integrated 15+ tokens across multiple blockchain networks with Fireblocks, and built fault-tolerant webhook delivery for business customers. Along the way, my work has cut fraudulent activity by 92%, brought in ~$200,000 in new revenue, and kept a government platform at 99.9% uptime.</p>
     <p>I work across the stack with Laravel, Node.js, TypeScript, React, and Vue on AWS and Azure, and I’m looking for a role that challenges me and where I can bring real value to the team and product.</p>
     <p className="education"><strong>{site.education.degree}</strong><br/>{site.education.school} · {site.education.dates}</p></div>
   </div></section>;

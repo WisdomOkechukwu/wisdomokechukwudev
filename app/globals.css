@@ -106,7 +106,6 @@ body[data-header-tone="light"] .mast .resume-button:hover {color:var(--gold)}
 .story-cover {text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;gap:50px;background:#273c31;color:#fff8dd}
 #work-tribe .story-cover {background:#47374d;color:#f7dfef}
 #work-open-policy .story-cover {background:#2e4377;color:#e6efff}
-#work-tapol .story-cover {background:#704226;color:#ffeada}
 #work-yaocrypt .story-cover {background:#5a4a1e;color:#fff1c9}
 #work-hara .story-cover {background:#3b4b51;color:#e2f1ee}
 .story-cover>p {font-size:.9rem;font-variant-numeric:tabular-nums}

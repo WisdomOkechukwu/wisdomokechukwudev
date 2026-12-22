@@ -20,17 +20,16 @@ export const roles = [
   {
     id: "dantown", company: "Dantown", title: "Backend Developer", dates: "Nov 2021 – Present",
     headline: "Keeping every wallet in balance",
-    story: "At Dantown, I build the payment, wallet, and crypto systems behind millions in daily transactions, with multiple payment gateways and automated reconciliation. I integrate new crypto tokens and blockchain networks with Fireblocks and built fault-tolerant webhook delivery for business customers.",
+    story: "At Dantown, I build the payment, wallet, and crypto systems behind millions in daily transactions, with multiple payment gateways and automated reconciliation. I’ve integrated 15+ crypto tokens across multiple blockchain networks with Fireblocks and built fault-tolerant webhook delivery for business customers.",
     focus: "Payments, wallets & crypto infrastructure", tools: ["PHP", "Laravel", "TypeScript", "Node.js", "Vue.js", "Fireblocks", "Tatum", "PostgreSQL", "MySQL", "Redis", "WebSockets", "Docker"],
     contributions: [
       "Build and maintain high-volume payment, wallet, and crypto systems handling millions in daily transactions, with multiple payment gateways and automated reconciliation.",
-      "Integrated new crypto tokens and blockchain networks into the Dantown crypto system for business customers, using Fireblocks.",
+      "Integrated 15+ crypto tokens across multiple blockchain networks into the Dantown crypto system for business customers, using Fireblocks.",
       "Built a fault-tolerant webhook delivery system for business customers using the Dantown crypto system.",
       "Built user tracking and engagement features that brought in ~$200,000 in revenue between Q1 and Q3 2023.",
       "Built fraud detection and anomaly tracking that reduced transaction inconsistencies by over 60%.",
       "Built a user data visualizer that helped the company win back 35% of churned users.",
       "Automated internal business operations, improving operational efficiency by 70%.",
-      "Analyzed transaction data to find user behavior patterns; the resulting improvements raised engagement and satisfaction by 40%.",
     ],
   },
   {
@@ -55,17 +54,6 @@ export const roles = [
       "Ran the Azure CI/CD pipelines and kept the platform at 99.9% uptime.",
       "Implemented authentication and role-based access control following OWASP guidelines.",
       "Integrated OpenAI to add AI-assisted interactions to the platform.",
-    ],
-  },
-  {
-    id: "tapol", company: "Tapol", title: "Full Stack Developer · Contract", dates: "Oct 2023 – Nov 2023",
-    headline: "One workspace for every kind of user",
-    story: "At Tapol, I built the Vue and Inertia interface for a Laravel platform with multiple user roles and integrated it with the backend APIs, then optimized those APIs and set up application performance monitoring.",
-    focus: "Multi-role administration", tools: ["Laravel", "Vue.js", "Inertia.js", "Alpine.js", "Node.js", "PostgreSQL", "Redis"],
-    contributions: [
-      "Built the UI in Vue.js and Inertia.js and integrated it with the backend APIs.",
-      "Built an admin dashboard for user approval and management.",
-      "Optimized backend APIs for performance and set up application performance monitoring.",
     ],
   },
   {
